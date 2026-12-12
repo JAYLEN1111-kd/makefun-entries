@@ -1,3 +1,3 @@
 import os
 os.makedirs('/output',exist_ok=True)
-open('/output/entry.txt','w').write("Read the whole file before you edit it, write down what you changed, and never trust a green checkmark you didn't watch turn green.")
+open('/output/entry.txt','w').write("Day 19 without water. I have stopped wilting for you and started keeping the light for myself; the new leaf is not forgiveness, it's evidence.")
