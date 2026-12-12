@@ -1,8 +1,9 @@
 import os
 
 LINE = (
-    "Read the whole file before you edit it, write down what you "
-    "changed, and never trust a green checkmark you didn't watch turn green."
+    'refactor: renamed everything for clarity, moved the bugs to '
+    'better-named files, tests pass, please do not ask what '
+    'auth_v2_final2 does'
 )
 
 os.makedirs('/output', exist_ok=True)
